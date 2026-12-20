@@ -1,0 +1,4 @@
+backend/tasks.json
+backend/server.log
+__pycache__/
+*.pyc
